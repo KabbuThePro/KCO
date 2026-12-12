@@ -1,0 +1,1072 @@
+html,
+body {
+  overflow-x: hidden;
+}
+.header {
+  background-image: linear-gradient(to bottom right, #00ff41, #007307);
+  color: white;
+  font-family: Trebuchet MS;
+  font-weight: bold;
+  font-size: 30px;
+  text-align: center;
+  margin-left: 10px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 20px;
+}
+button {
+  color: #ffffff;
+  width: 200px;
+  height: 50px;
+  background: transparent;
+  padding: 12px 15px;
+  border: none;
+  text-align: center;
+  text-transform: uppercase;
+  transition: box-shadow 0.3s ease, color 0.3s ease;
+  z-index: 1;
+}
+@media (max-width: 768px) {
+  button {
+    width: 80px;
+    font-size: 9px;
+    padding-botomm: 0;
+    margin-bottom: 0;
+  }
+}
+button:hover {
+  cursor: pointer;
+  color: rgba(255, 255, 255, 1);
+  box-shadow: inset 0 4.999997em 0 0 rgba(0, 0, 0, 0.2);
+}
+
+body {
+  font-family: Trebuchet MS, sans-serif;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(30, 30, 30);
+}
+.highlight {
+  color: white;
+  background-color: white;
+  transition: background-color 0.3s ease;
+}
+.highlight:hover {
+  color: white;
+  background-color: gray;
+}
+abbr {
+  cursor: help;
+  transition: color 0.3s ease;
+}
+.a {
+  font-size: 20px;
+}
+.faltu {
+  color: #ff0000;
+  font-style: oblique;
+}
+abbr:hover {
+  color: aqua;
+  cursor: help;
+}
+header {
+  background-image: url(https://cdn.glitch.global/968b15e2-5fe8-404e-8833-74cebe2f48f5/LordCricketGround.jpg?v=1730122161368);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+  font-weight: bold;
+  font-size: 30px;
+  text-align: center;
+  padding-bottom: 5px;
+  border-radius: 5px;
+}
+.headertext {
+  margin-left: 160px;
+  margin-right: 160px;
+  margin-top: 40px;
+  background: rgba(0, 0, 0, 0.4);
+}
+@media (max-width: 768px) {
+  .headertext {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    font-family: "Trebuchet MS";
+  }
+  .headertext .slide-in-text {
+    font-size: 27px;
+  }
+  .headertext .fade-in-text {
+    font-size: 18px;
+  }
+}
+.flexcontainer1 {
+  display: flex;
+  flex-direction: row;
+  align-content: center;
+  justify-content: center;
+}
+@media (max-width: 768px) {
+  header .fade-in-text {
+    font-size: 20px;
+  }
+  header .slide-in-text {
+    font-size: 40px;
+  }
+}
+h1 {
+  margin: 10px 0;
+  color: white;
+}
+h3 {
+  color: rgb(0, 190, 255);
+  font-size: 22px;
+}
+.good {
+  border: none;
+  color: white;
+  border-radius: 0px;
+  padding-left: 10px;
+  background: rgb(30, 30, 30);
+  border-bottom: solid black;
+}
+#faltugiri {
+  border: none;
+  padding-left: 10px;
+  margin-top: 20px;
+  color: white;
+  background: rgb(30, 30, 30);
+}
+form {
+  display: grid;
+  gap: 10px;
+  width: 300px;
+  height: 100px;
+  background: transparent;
+}
+input {
+  border-radius: 10px;
+  height: 35px;
+  border: solid 3px white;
+}
+
+.kab {
+  background-color: transparent;
+  color: white;
+  height: 60px;
+  font-size: 28px;
+  font-weight: bold;
+  font-family: Trebuchet MS;
+  transition: background-color 0.3s ease, color 0.3s ease, border 0.3s ease;
+  border: solid;
+}
+.kab:hover {
+  background-color: white;
+  color: rgb(255, 230, 25);
+  border: solid white;
+}
+.log {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 15px;
+}
+/* This Section Below is the CSS for Rules Page*/
+.bat {
+  border: transparent 5px;
+  padding-left: 15px;
+  border-radius: 15px;
+  background-image: url(https://cdn.glitch.global/968b15e2-5fe8-404e-8833-74cebe2f48f5/6511f00edc296dc781435139_PTI03_28_2021_000095B_1616933999870_1616934269462.webp?v=1724754646294);
+  background-size: 100%;
+  background-position: top;
+  color: white;
+  transition: background-size 0.7s ease-in-out;
+}
+.bat:hover {
+  background-size: 108%;
+}
+.head {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.ball {
+  border: transparent 5px;
+  padding-left: 15px;
+  border-radius: 15px;
+  background-image: url(https://cdn.glitch.global/968b15e2-5fe8-404e-8833-74cebe2f48f5/Cricket%20Ball.webp?v=1724754242747);
+  background-size: 100%;
+  background-position: center;
+  color: white;
+  transition: background-size 0.7s ease-in-out;
+}
+.ball:hover {
+  background-size: 108%;
+}
+@media (max-width: 768px) {
+  .ball {
+    background-size: cover;
+    transition: all 0.6s ease-in-out;
+  }
+  .ball:hover {
+    background-size: cover;
+  }
+}
+@media (max-width: 768px) {
+  .bat {
+    background-size: cover;
+    transition: background-size 0.6s ease-in-out;
+  }
+  .bat:hover {
+    background-size: cover;
+  }
+}
+.feild {
+  border: transparent 5px;
+  padding-left: 15px;
+  border-radius: 15px;
+  background-image: url(https://cdn.glitch.global/968b15e2-5fe8-404e-8833-74cebe2f48f5/MS-Dhoni-Impossible-Catch.jpg?v=1724754416350);
+  background-size: 100%;
+  background-position: center;
+  color: white;
+  transition: background-size 0.7s ease-in-out;
+}
+.feild:hover {
+  background-size: 108%;
+}
+@media (max-width: 768px) {
+  .feild {
+    background-size: cover;
+    transition: background-size 0.6s ease-in-out;
+  }
+  .feild:hover {
+    background-size: cover;
+  }
+}
+.out {
+  border: transparent 5px;
+  padding-left: 15px;
+  border-radius: 15px;
+  background-image: url(https://cdn.glitch.global/968b15e2-5fe8-404e-8833-74cebe2f48f5/sdha?v=1724754998195);
+  background-size: 100%;
+  background-position: center 80%, left 20%;
+  color: white;
+  transition: background-size 0.7s ease-in-out;
+}
+.out:hover {
+  background-size: 108%;
+}
+@media (max-width: 768px) {
+  .out {
+    background-size: cover;
+    transition: all 0.6s ease-in-out;
+  }
+  .out:hover {
+    background-size: cover;
+  }
+}
+/*Rules CSS section Finished */
+
+/*FOOTER*/
+footer {
+  background: rgb(20, 20, 20);
+  color: rgb(255, 255, 255);
+  padding: 20px;
+  position: relative;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+}
+@media (max-width: 768px) {
+  footer {
+    height: 70px;
+    text-align: center;
+  }
+  footer h2 {
+    font-size: 15px;
+  }
+  footer p {
+    font-size: 10px;
+  }
+}
+/*FOOTER OVER*/
+@media (max-width: 768px) {
+  .head {
+    flex-direction: row;
+  }
+
+  .head button {
+    font-size: 9px;
+    margin-bottom: 0px;
+    width: 100%;
+  }
+}
+#navigate {
+  display: flex;
+  justify-content: flex-start;
+  background: transparent;
+  padding: 0px 0;
+  margin-top: 10px;
+}
+@media (max-width: 768px) {
+  #navigate {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 0px;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+}
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 18px;
+  }
+
+  button {
+    width: 90%;
+  }
+
+  footer {
+    font-size: 14px;
+  }
+}
+.schedule {
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #cccccc;
+  border-radius: 15px;
+  background: linear-gradient(150deg, rgb(0, 190, 255), rgb(0, 250, 255));
+}
+
+.day {
+  margin-bottom: 20px;
+  border: solid white 3px;
+  border-radius: 10px;
+  padding-left: 8px;
+}
+
+.day h3 {
+  background: transparent;
+  color: #ffffff;
+  padding: 10px;
+  border-radius: 5px;
+}
+.match {
+  background: transparent;
+  padding: 8px 0;
+  border-bottom: 1px solid #dddddd;
+  border-radius: 6px;
+  padding-left: 5px;
+  transition: background 0.01s ease, color 0.01s ease;
+  color: white;
+}
+
+.match:hover {
+  background: white;
+  color: black;
+}
+
+.day .match {
+  padding: 8px 0;
+  border-bottom: 1px solid #dddddd;
+}
+
+.rival {
+  background: transparent;
+  color: white;
+  transition: background 0.5s ease, color 0.01s ease;
+}
+.rival:hover {
+  background: linear-gradient(
+    to bottom left,
+    rgb(250, 5, 20) 11.2%,
+    rgb(150, 5, 20) 91.7%
+  );
+  color: white;
+}
+
+.day .match:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 768px) {
+  .schedule {
+    padding: 10px;
+    margin: 5px;
+  }
+
+  .day h3 {
+    font-size: 18px;
+  }
+
+  .day .match {
+    font-size: 14px;
+  }
+}
+
+span {
+  font-weight: bold;
+  color: red;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-family: Trebuchet MS;
+  background: linear-gradient(150deg, rgb(0, 190, 255), rgb(0, 250, 255));
+  border: 9px solid white;
+  border-radius: 20px;
+}
+
+table,
+th,
+td {
+  border: 1px solid white;
+  border-radius: 0px;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: center;
+}
+
+thead {
+  background: linear-gradient(150deg, rgb(0, 190, 255), rgb(0, 250, 255));
+  color: #ffffff;
+}
+
+thead th {
+  font-weight: bold;
+}
+
+tbody tr {
+  background: transparent;
+  color: white;
+  font-size: 100%;
+  transition: background 0.4s ease, color 0.4s ease, font-size 0.4s ease;
+}
+
+tbody tr:hover {
+  background: #f9f9f9;
+  color: rgb(0, 150, 255);
+  font-size: 117%;
+}
+@media (max-width: 768px) {
+  body {
+    font-family: Trebuchet MS;
+  }
+  table {
+    width: 100%;
+  }
+}
+.stats-card {
+  background: linear-gradient(150deg, rgb(0, 190, 255), rgb(0, 250, 255));
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+  padding: 40px;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  margin: 0px;
+}
+
+.stats-header {
+  text-align: center;
+  border-bottom: 2px solid #dddddd;
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+}
+
+.stats-header h1 {
+  font-size: 56px;
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  color: #ffffff;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.stats-item {
+  text-align: center;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stats-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.stats-item h2 {
+  font-size: 24px;
+  margin: 0;
+  color: #666666;
+}
+
+.stats-item p {
+  font-size: 22px;
+  margin: 10px 0 0;
+  color: #333333;
+}
+
+@media (max-width: 768px) {
+  .stats-card {
+    margin-top: 100px;
+  }
+  .stats-header h1 {
+    font-size: 28px;
+  }
+
+  .stats-item h2 {
+    font-size: 20px;
+  }
+
+  .stats-item p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-header h1 {
+    font-size: 24px;
+  }
+
+  .stats-item h2 {
+    font-size: 18px;
+  }
+
+  .stats-item p {
+    font-size: 16px;
+  }
+
+  .stats-card {
+    padding: 15px;
+    background-color: transparent;
+  }
+}
+#sstats {
+  background: linear-gradient(150deg, rgb(0, 190, 255), rgb(0, 250, 255));
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+.content {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+#moreBtn {
+  background-color: transparent;
+  color: rgb(0, 190, 255);
+  border: none;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+#moreBtn:hover {
+  background-color: transparent;
+}
+
+.navbar {
+  overflow: hidden;
+  background-color: transparent;
+  font-family: Trebuchet MS;
+}
+
+.navbar a {
+  float: right;
+  font-size: 16px;
+  color: white;
+  text-align: center;
+  padding: 0;
+  text-decoration: none;
+}
+
+.dropdown {
+  float: right;
+  overflow: hidden;
+}
+.dropbtn {
+  background-color: transparent;
+  color: rgb(0, 190, 255);
+  border: solid;
+  justify-content: flex-end;
+}
+
+.dropdown .dropbtn {
+  font-size: 16px;
+  border: none;
+  outline: none;
+  color: rgb(255, 255, 25);
+  padding: 0px 0px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+.dropdown-content a {
+  float: none;
+  color: black;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+@media (max-width: 768px) {
+  .dropdown-content {
+    min-width: 20px;
+  }
+}
+
+.navbar a:hover,
+.dropdown:hover .dropbtn {
+  background-color: transparent;
+}
+.dropdown-content {
+  display: none;
+  color: rgb(255, 255, 25);
+  position: absolute;
+  background: rgb(0, 190, 255);
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  position: absolute;
+  left: 30;
+  right: auto;
+  max-width: 70vw;
+  overflow-wrap: break-word;
+}
+
+.navi {
+  background: transparent;
+  color: rgb(0, 190, 255);
+}
+.navi:hover {
+  background: transparent;
+  color: rgb(255, 255, 255);
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.headerbg {
+  width: 100%;
+  background-image: url(https://cdn.glitch.global/968b15e2-5fe8-404e-8833-74cebe2f48f5/bc551eae5b96dbbe294162d52a123ba1229a73f168738566c9eee89c46dc9948_5842873.jpg?v=1726051318539);
+  background-size: cover;
+  color: white;
+  background-position: center 60%;
+  padding: 50px;
+  padding-left: 80px;
+  align-text: center;
+  justify-content: center;
+}
+.headerbg h1 {
+  font-size: 40px;
+}
+.headerbg p {
+  font-size: 20px;
+}
+@media (max-width: 768px) {
+  .headerbg {
+    padding: 15px;
+  }
+}
+.slide-in-text {
+  position: relative;
+  opacity: 0;
+  transform: translateY(-100%);
+  animation: slideIn 1s forwards ease-out;
+}
+
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.fade-in-text {
+  opacity: 0;
+  animation: fadeIn 1.3s forwards ease-in;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+.kabbu-image {
+  height: 300px;
+  width: 300px;
+  border-radius: 150px;
+  padding-left: 0px;
+  grid-area: "image";
+  grid-row: span 2;
+  transition: all 0.4s ease;
+}
+.kabbu h2 {
+  grid-area: "heading";
+  grid-column: span 3;
+  font-size: 60px;
+  transition: all 0.4s ease;
+}
+.kabbu p {
+  grid-area: "p";
+  font-size: 30px;
+  grid-column: span 3;
+  transition: all 0.4s ease;
+}
+.kabbu {
+  margin-left: 30px;
+  backgroud-color: white;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 1fr 1fr;
+  transition: all 0.5s ease;
+}
+.kabbu:hover {
+  background-color: rgb(0, 199, 255);
+}
+.kabbu h2:hover {
+  font-size: 65px;
+}
+.kabbu p:hover {
+  font-size: 35px;
+}
+.kabbu-image:hover {
+  height: 320px;
+  width: 320px;
+  border-radius: 160px;
+}
+@media (max-width: 768px) {
+  .kabbu {
+    text-align: flex-start;
+    align-items: center;
+  }
+  .kabbu h2 {
+    font-size: 30px;
+    padding-left: 10px;
+  }
+  .kabbu h2:hover {
+    font-size: 30px;
+  }
+  .kabbu p {
+    font-size: 15px;
+    padding-left: 10px;
+  }
+  .kabbu p:hover {
+    font-size: 15px;
+  }
+  .kabbu-image {
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+  }
+}
+/* MATCHES SECTION CSS*/
+.a1 {
+  text-align: center;
+}
+.name {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 27px;
+}
+.gc1 {
+  border: solid rgb(50, 50, 50) 2px;
+  margin: 20px;
+  background: rgb(30, 30, 30);
+}
+.maingrid {
+  display: grid;
+  grid-template: 1fr 1fr / 1fr 1fr;
+  grid-template-areas:
+    "a,b"
+    "c,d";
+  grid-gap: 10px;
+  padding: 20px;
+}
+.name1 {
+  grid-area: "a";
+  text-align: center;
+  transition: all ease 0.4s;
+}
+.name1,
+.name2,
+.run1,
+.run2 {
+  font-size: 25px;
+  border: none;
+  background: rgb(60, 60, 60);
+}
+
+.name1:hover {
+  font-size: 25px;
+}
+.name2 {
+  grid-area: "b";
+  text-align: center;
+  transition: all ease 0.4s;
+}
+.name2:hover {
+  font-size: 25px;
+}
+
+.run1 {
+  grid-area: "c";
+  text-align: center;
+  transition: all ease 0.4s;
+}
+.run2 {
+  grid-area: "d";
+  text-align: center;
+  transition: all ease 0.4s;
+}
+.run1:hover {
+  font-size: 25px;
+}
+.run2:hover {
+  font-size: 25px;
+}
+@media (max-width: 768px) {
+  body {
+    font-family: Trebuchet MS, Ariel;
+  }
+  .name {
+    font-size: 15px;
+    transition: all 0.4s ease;
+  }
+  .name:hover {
+    font-size: 15px;
+  }
+  .name1 {
+    font-size: 14px;
+    transition: all 0.4s ease;
+  }
+  .name1:hover {
+    font-size: 14px;
+  }
+  .name2 {
+    font-size: 14px;
+    transition: all 0.4s ease;
+  }
+  .name2:hover {
+    font-size: 14px;
+  }
+  .run1 {
+    font-size: 14px;
+    transition: all 0.4s ease;
+  }
+  .run1:hover {
+    font-size: 14px;
+  }
+  .run2 {
+    font-size: 14px;
+    transition: all 0.4s ease;
+  }
+  .run2:hover {
+    font-size: 14px;
+  }
+}
+.b1 {
+  margin: 20px;
+}
+.playerstxt {
+  text-align: center;
+  font-size: 60px;
+  display: grid;
+}
+@media (max-width: 768px) {
+  .playerstxt {
+    text-align: center;
+    font-size: 39;
+    display: grid;
+  }
+}
+.plr {
+  margin-left: 10px;
+  text-align: center;
+}
+.plr span {
+  color: rgb(0, 180, 255);
+}
+/*MATCHES OVER*/
+
+/*HEADER CSS*/
+.kbchdr {
+  font-size: 36px;
+  color: white;
+  box-shadow: none;
+  width: 280px;
+  transition: all 0.2s ease-in-out;
+  padding-left: 10px;
+  border-radius: 30px;
+}
+
+.participants {
+  color: rgb(255, 255, 255);
+}
+.participants h2 {
+  color: rgba(255, 255, 255, 1);
+  text-align: left;
+  padding-left: 15px;
+  font-size: 40px;
+}
+.participants p {
+  color: rgba(255, 255, 255, 1);
+  text-align: left;
+  padding-left: 15px;
+  font-size: 26px;
+}
+@media (max-width: 768px) {
+  .participants h2 {
+    color: rgba(255, 255, 255, 1);
+    font-size: 28px;
+    text-align: left;
+    padding-left: 15px;
+  }
+  .participants p {
+    color: rgba(255, 255, 255, 1);
+    font-size: 16px;
+    text-align: left;
+    padding-left: 15px;
+  }
+}
+/*HEADER OVER*/
+
+.kbc-main {
+  padding-left: 20px;
+}
+.kbc-main h2 {
+  padding-left: 25px;
+}
+.img1 {
+  padding-top: 0px;
+  padding-bottom: 0px;
+  width: 1300px;
+  border: solid 3px black;
+  align-items: center;
+}
+.img1header {
+  text-align: center;
+  font-size: 45px;
+}
+@media (max-width: 480px) {
+  .img1 {
+    width: 400px;
+    border: solid 3px black;
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+  .img1header {
+    text-align: left;
+    font-size: 23px;
+  }
+}
+@media (max-width: 768px) {
+  .img1 {
+    width: 350px;
+    border: solid 3px black;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    margin-left: none;
+  }
+  .img1header {
+    text-align: center;
+    font-size: 34px;
+  }
+}
+.playoffs {
+  background: rgb(50, 200, 255);
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+.playoffs h2 {
+  text-align: center;
+  color: white;
+  font-size: 40px;
+}
+.playoffs .gc1 {
+  background: rgb(70, 140, 255);
+  border: none;
+  color: white;
+  padding-top: 7px;
+}
+.playoffs .name1 {
+  background: rgb(90, 100, 255);
+  text-align: center;
+}
+.playoffs .run1 {
+  background: rgb(90, 100, 255);
+  text-align: center;
+}
+.playoffs .name2 {
+  background: rgb(90, 100, 255);
+  text-align: center;
+}
+.playoffs .run2 {
+  background: rgb(90, 100, 255);
+  text-align: center;
+}
+.abc {
+  padding-left: 20px;
+}
+@media (max-width: 768px) {
+  .abc {
+    font-size: 20px;
+  }
+  .playoffs h2 {
+    font-size: 34px;
+  }
+  .playoffs {
+    padding-top: 10px;
+  }
+}
+.tournaments {
+  background-color: rgb(30, 30, 30);
+  padding: 10px;
+}
+.listt {
+  display: flex;
+  flex-direction: row;
+  button {
+    color: white;
+    background-color: rgb(30, 30, 30);
+    width: 200px;
+  }
+}
+.foot {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.gid1 {
+  grid-area: item1;
+}
+.gid2 {
+  grid-area: item2;
+}
+.gid3 {
+  grid-area: item3;
+}
+.gid4 {
+  grid-area: item4;
+}
