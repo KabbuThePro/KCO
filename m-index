@@ -1,0 +1,53 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="stylesheet" href="mobile.css" />
+    <script>
+      function checkScreenSize() {
+        if (window.innerWidth > 768) {
+         window.location.replace("index.html");
+        }
+        checkScreenSize()
+      }
+      window.addEventListener("resize", checkScreenSize);
+    </script>
+  <link rel="shortcut icon" type="jpg" href="https://cdn.glitch.global/968b15e2-5fe8-404e-8833-74cebe2f48f5/KCO.jpg?v=1745904604926"/>
+
+  </head>
+  <body style="background-color: #13311a;">
+    <header>
+      <div class="headertext">
+        <h1 class="slide-in-text" style="color: #a39761;">Kabbu Cricket Organitation</h1>
+        <p class="fade-in-text" style="color: #94A3B8; font-size: 24px;">Absolute Faltugiri<br><span style="font-size: 15px;">Made by KabbuThePro | Version 26.12.17</span></p>
+     
+        <div class="flexmain">
+          <div class="flexcontainertop">
+            <a href="m-index.html"><button >Home</button></a>
+            <a href="m-matches.html"><button >Tournaments</button></a>
+            <a href="m-rules.html"><button >Rules</button></a>
+            <a href="m-achievement.html"><button >Achievements</button></a>
+            
+          </div>
+          <br>
+          
+          <div class="flexcontainerbottom">
+            <div class="l1">
+              <p style="font-size:17px;"><span style="font-size: 40px; font-weight: bold; color: #a39761;">4373</span>  Runs Scored (Recorded)<br></p>
+              <p style="font-size:17px;"><span style="font-size: 40px; font-weight: bold; color: #a39761;">179</span>  Wickets Taken (Recorded)<br></p>
+              <p style="font-size:17px;"><span style="font-size: 40px; font-weight: bold; color: #a39761;">244</span>  Fours hit<br></p>
+            </div>
+            <div class="l2">
+              <p style="font-size:17px;"><span style="font-size: 40px; font-weight: bold; color: #a39761;">134</span>  Sixes hit<br></p>
+              <p style="font-size:17px;"><span style="font-size: 40px; font-weight: bold; color: #a39761;">27</span>  Half Centuries made<br></p>
+              <p style="font-size:17px;"><span style="font-size: 40px; font-weight: bold; color: #a39761;">2</span>  Centuries made<br></p>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </header>
+    
+  </body>
+</html>
