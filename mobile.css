@@ -1,0 +1,203 @@
+html {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #102305;
+}
+
+.headertext {
+    align-items: center;
+    justify-content: center;
+}
+
+.slide-in-text {
+    text-align: center;
+    font-size: 50px;
+    margin: 0px;
+    padding: 0px;
+}
+.fade-in-text {
+    text-align: center;
+    font-size: 20px;
+}
+
+.flexcontainertop {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    align-items: left;
+    justify-content: left;
+    text-align: center;
+    padding-left: 0px;
+    margin-left: 0px;
+
+    buttons {
+        width: 150px;
+        height: 40px;
+        border-radius: 5px;
+        background-color: transparent;
+        color: #a39761;
+    }
+}
+
+.flexcontainerbottom {
+    justify-content: center;
+    align-items: left;
+    text-align: left;
+    padding-left: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: #94a3b8;
+    background-color: rgba(255,255,255, 0.09);
+    border-radius: 15px;
+}
+
+header {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #102305;
+}
+
+h1 {
+    text-align: center;
+}
+
+body {
+    background-color: #102305;
+}
+
+button {
+    width: 160px;
+    height: 40px;
+    background-color: transparent;
+    color: #a39761;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    border: solid #a39761 1px;
+    font-size: 20px;
+}
+
+button:hover {
+    background-color: rgba(163, 151, 97, 0.2);
+}
+
+.credits {
+    color: #94a3b8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.bat {
+  border: transparent 5px;
+  padding-left: 25px;
+  padding-right: 25px;
+  border-radius: 15px;
+  margin-left: 15px;
+  margin-right: 20px;
+  background-size: 100%;
+  background-color: rgba(163, 151, 97, 0.2);
+  background-position: center;
+  color: #94a3b8;
+  transition: background-size 0.7s ease-in-out;
+}
+
+.rules_sec {
+    color: #a39761;
+}
+
+.ball {
+  border: transparent 5px;
+  margin-left: 15px;
+  margin-right: 20px;
+  padding-left: 25px;
+  padding-right: 25px;
+  border-radius: 15px;
+  background-color: rgba(163, 151, 97, 0.2);
+  background-size: 100%;
+  background-position: center;
+  color: #94a3b8;
+  transition: background-size 0.7s ease-in-out;
+}
+
+.feild {
+  border: transparent 5px;
+  padding-left: 25px;
+  border-radius: 15px;
+  padding-right: 25px;
+  margin-left: 15px;
+  margin-right: 20px;
+  background-color: rgba(163, 151, 97, 0.2);
+  background-size: 100%;
+  background-position: center;
+  color: #94a3b8;
+  transition: background-size 0.7s ease-in-out;
+}
+
+.out {
+  border: transparent 5px;
+  padding-left: 25px;
+  margin-left: 15px;
+  margin-right: 20px;
+  padding-right: 25px;
+  background-color: rgba(163, 151, 97, 0.2);
+  border-radius: 15px;
+  background-size: 100%;
+  background-position: center 80%, left 20%;
+  color: #94a3b8;
+  transition: background-size 0.7s ease-in-out;
+}
+
+.conc {
+    text-align: center;
+    color: #a39761;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+}
+
+.good {
+  border: none;
+  color: #ffffff;
+  border-radius: 0px;
+  padding: 25px;
+  background: #102305;
+  font-size: 22px;
+  border-bottom: dotted 3px #a39761;
+}
+
+#faltugiri {
+  border: none;
+  margin-top: 20px;
+  color: white;
+  background: #102305;
+  padding: 25px;
+  
+  font-size: 22px;
+}
+
+abbr {
+    color: #a39761;
+}
+
+strong {
+    color: #a39761;
+}
+
+h3 {
+    font-style: oblique;
+}
+
+.faltu {
+    color: red;
+}
+
+.listt {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.mp {
+    color: #94a3b8;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: oblique;
+}
