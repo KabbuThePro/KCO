@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html>
   <head>
     <meta charset="UTF-8" />
@@ -6,60 +5,48 @@
     <title>Home</title>
     <link rel="stylesheet" href="style.css" />
     
-  <link rel="shortcut icon" type="jpg" href="https://ibb.co/XZWgzTbm"/>
+    <script>
+      function checkScreenSize() {
+        if (window.innerWidth <= 768) {
+         window.location.replace("m-index.html");
+        }
+        checkScreenSize();
+      }
+      window.addEventListener("resize", checkScreenSize);
+    </script>
+
+  <link rel="shortcut icon" type="jpg" href="https://cdn.glitch.global/968b15e2-5fe8-404e-8833-74cebe2f48f5/KCO.jpg?v=1745904604926"/>
 
   </head>
-  <body>
+  <body style="background-color: #13311a;">
     <header>
       <div class="headertext">
-        <br />
-
-        <h1 class="slide-in-text">Kabbu Cricket Organisation</h1>
-        <p class="fade-in-text">Organising Cricket Tournaments</p>
-
-        <div class="flexcontainer1">
-          <a href="index.html"><button>Home</button></a>
-          <a href="matches.html"><button>Tournaments</button></a>
-          <a href="rules.html"><button>Rules</button></a>
-          <a href="achievement.html"><button>Achievements</button></a>
+        <h1 class="slide-in-text" style="color: #a39761;">Kabbu Cricket Organisation</h1>
+        <p class="fade-in-text" style="color: #94A3B8; font-size: 37px;">Absolute Faltugiri</p>
+        <div class="flexmain">
+          
+          <div class="flexcontainerleft">
+            <div class="l1">
+              <p style="font-size:17px;"><span style="font-size: 40px; font-weight: bold; color: #a39761;">4373</span>  Runs Scored (Recorded)<br></p>
+              <p style="font-size:17px;"><span style="font-size: 40px; font-weight: bold; color: #a39761;">179</span>  Wickets Taken (Recorded)<br></p>
+              <p style="font-size:17px;"><span style="font-size: 40px; font-weight: bold; color: #a39761;">244</span>  Fours hit<br></p>
+            </div>
+            <div class="l2">
+              <p style="font-size:17px;"><span style="font-size: 40px; font-weight: bold; color: #a39761;">134</span>  Sixes hit<br></p>
+              <p style="font-size:17px;"><span style="font-size: 40px; font-weight: bold; color: #a39761;">27</span>  Half Centuries made<br></p>
+              <p style="font-size:17px;"><span style="font-size: 40px; font-weight: bold; color: #a39761;">2</span>  Centuries made<br></p>
+            </div>
+          </div>
+          <div class="flexcontainerright">
+            <a href="index.html"><button style="border-radius: 20px; border-top: 2px solid #a39761; border-bottom: 2px solid #a39761; border-left: 2px solid #a39761; border-right: 2px solid #a39761;">Home</button></a>
+            <a href="matches.html"><button style="border-radius: 20px; border-top: 2px solid #a39761; border-bottom: 2px solid #a39761; border-left: 2px solid #a39761; border-right: 2px solid #a39761;">Tournaments</button></a>
+            <a href="rules.html"><button style="border-radius: 20px; border-top: 2px solid #a39761; border-bottom: 2px solid #a39761; border-left: 2px solid #a39761; border-right: 2px solid #a39761;">Rules</button></a>
+            <a href="achievement.html"><button style="border-radius: 20px; border-top: 2px solid #a39761; border-bottom: 2px solid #a39761; border-left: 2px solid #a39761; border-right: 2px solid #a39761;">Achievements</button></a>
+            <p class="credits">Made by KabbuThePro | Version 26.12.17</p>
+          </div>
         </div>
-      </div>
-      <div class="participants">
-        <h2>Participants:</h2>
-        <p>Aditya, Premsai, Sudhindra, Avanish, Shubh, Anuj, Girish</p>
       </div>
     </header>
-    <main>
-      <div class="b1">
-        <h2 class="kbchdr">Kabbu Premier League 2025</h2>
-        <p>
-          New tournament starting from <date>1st May 2025</date> in JB ground.
-          This tournament will have a total of 24 matches each consisting of 4
-          overs and 2 wickets per innings. The scores will be stored in an app
-          to make data storage more efficient. We will have practice matches
-          from 26th april to 30th april so that the players will have little
-          practice before playing official matches.
-        </p>
-      </div>
-    </main>
-    <footer>
-      <h2>Made by Aditya, Premsai and Sudhindra</h2>
-      <div class="foot">
-        
-      
-      <p>Links:</p>
-      <br />
-          <div class="gid1">
-            
-        <a href="index.html"><button>Home</button></a></div>
-      <br>
-          <div class="gid2"><a href="matches.html"><button>Tournaments</button></a></div>
-      <br>
-          <div class="gid3"><a href="rules.html"><button>Rules</button></a></div>
-      <br>
-          <div class="gid4"><a href="achievement.html"><button>Achievements</button></a></div>
-        </div>
-      <p>Version 5.11</p>
-    </footer>
+    
   </body>
 </html>
